@@ -2,34 +2,34 @@
 # See: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
 
 # Default owner for everything in the repository
-* @jhonnyisaacc
+* @heyjonyyy
 
 # Source of truth - JSON files in output directory
 # These contain the actual transcribed Hebrew texts
-/output/ @jhonnyisaacc
+/output/ @heyjonyyy
 
 # Frontend web application
-/frontend/ @jhonnyisaacc
+/frontend/ @heyjonyyy
 
 # Processing scripts (PDF download, image extraction, AI transcription)
-/scripts/ @jhonnyisaacc
+/scripts/ @heyjonyyy
 
 # Python source code
-/src/ @jhonnyisaacc
+/src/ @heyjonyyy
 
 # Data files (source materials, references)
-/data/ @jhonnyisaacc
+/data/ @heyjonyyy
 
 # Documentation
-/docs/ @jhonnyisaacc
+/docs/ @heyjonyyy
 
 # Project configuration files
-/setup.py @jhonnyisaacc
-/requirements.txt @jhonnyisaacc
-/Makefile @jhonnyisaacc
-/run.sh @jhonnyisaacc
+/setup.py @heyjonyyy
+/requirements.txt @heyjonyyy
+/Makefile @heyjonyyy
+/run.sh @heyjonyyy
 
 # GitHub configuration and workflows
-/.github/ @jhonnyisaacc
+/.github/ @heyjonyyy
 
 

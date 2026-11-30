@@ -55,12 +55,12 @@ Comprehensive CSP to prevent XSS and injection attacks:
 
 ```
 default-src 'self'
-script-src 'self' 'unsafe-eval' 'unsafe-inline' https://storage.ko-fi.com
-style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://storage.ko-fi.com
+script-src 'self' 'unsafe-eval' 'unsafe-inline'
+style-src 'self' 'unsafe-inline' https://fonts.googleapis.com
 font-src 'self' https://fonts.gstatic.com
 img-src 'self' data: https:
-connect-src 'self' https://ko-fi.com https://storage.ko-fi.com
-frame-src 'self' https://ko-fi.com
+connect-src 'self'
+frame-src 'self'
 frame-ancestors 'none'
 base-uri 'self'
 form-action 'self'
@@ -71,7 +71,6 @@ form-action 'self'
 - `unsafe-eval` required by Next.js for hot reload
 - `unsafe-inline` required for styled-jsx and Tailwind
 - Google Fonts whitelisted for typography
-- Ko-fi domains are permitted globally so client-side navigation can render the donate widget on first visit without reload
 
 ---
 

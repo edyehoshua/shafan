@@ -2,7 +2,6 @@ import { DONATION_CONFIG, BRAND_CONFIG } from '@/lib/config'
 import { Locale } from '@/lib/locale'
 import { t } from '@/lib/translations'
 import type { Metadata } from 'next'
-import KoFiButton from '@/components/KoFiButton'
 
 const SOCIAL_IMAGE_URL = BRAND_CONFIG.socialImageUrl
 
@@ -89,7 +88,6 @@ export default async function DonatePage({ params }: PageProps) {
         <div
           className={`space-y-6 text-gray ${isRTL ? 'font-hebrew' : 'font-ui-latin'}`}
         >
-          <KoFiButton />
           {/* GitHub Sponsor */}
           <a
             href={DONATION_CONFIG.githubSponsor}
@@ -113,7 +111,7 @@ export default async function DonatePage({ params }: PageProps) {
                 rel="noopener noreferrer"
                 className="underline underline-offset-2 hover:text-black transition-colors"
               >
-                @jhonnyisaacc
+                @edyhvh
               </a>
             </span>
           </p>
