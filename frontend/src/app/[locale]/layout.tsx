@@ -148,7 +148,6 @@ export default async function LocaleLayout({
     sameAs: [
       `https://x.com/${BRAND_CONFIG.twitterHandle.replace('@', '')}`,
       BRAND_CONFIG.githubUrl,
-      BRAND_CONFIG.youtubeUrl,
     ],
   }
   const personJsonLd = {
@@ -159,7 +158,6 @@ export default async function LocaleLayout({
     sameAs: [
       BRAND_CONFIG.authorUrl,
       `https://x.com/${BRAND_CONFIG.twitterHandle.replace('@', '')}`,
-      BRAND_CONFIG.youtubeUrl,
     ],
   }
 

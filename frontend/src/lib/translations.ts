@@ -40,8 +40,6 @@ type TranslationKey =
   | 'info_follow'
   | 'info_youtube_title'
   // Donate page
-  | 'donate_contact_prefix'
-  | 'donate_telegram_label'
   | 'donate_meta_title'
   | 'donate_meta_description'
   // Correction warning
@@ -103,9 +101,6 @@ const translations: Record<Locale, Record<TranslationKey, string>> = {
     info_follow: 'Follow the project',
     info_youtube_title: "Yeshua the Messiah's Besorah",
     // Donate page
-    donate_contact_prefix:
-      'if you wanna know other methods to donate please contact me on',
-    donate_telegram_label: 'telegram',
     donate_meta_title: 'Support Shafan',
     donate_meta_description:
       'Help keep Shafan free and growing. Support the project and reach out for more ways to donate.',
@@ -168,9 +163,6 @@ const translations: Record<Locale, Record<TranslationKey, string>> = {
     info_follow: 'Sigue el proyecto',
     info_youtube_title: 'La Besorah de Yeshúa el Mesías',
     // Donate page
-    donate_contact_prefix:
-      'si quieres conocer otros métodos para donar por favor contáctame en',
-    donate_telegram_label: 'telegram',
     donate_meta_title: 'Apoya Shafan',
     donate_meta_description:
       'Ayuda a mantener Shafan gratis y en crecimiento. Apoya el proyecto y contáctame para más formas de donar.',
@@ -233,9 +225,6 @@ const translations: Record<Locale, Record<TranslationKey, string>> = {
     info_follow: 'עקבו אחרי הפרויקט',
     info_youtube_title: 'בְּשׂוֹרַת יֵשׁוּעַ הַמָּשִׁיחַ',
     // Donate page
-    donate_contact_prefix:
-      'אם תרצה לדעת על דרכי תרומה נוספות, אפשר ליצור איתי קשר ב',
-    donate_telegram_label: 'טלגרם',
     donate_meta_title: 'תמכו ב־Shafan',
     donate_meta_description:
       'עזרו לשמור את Shafan חופשי ומתפתח. תמכו בפרויקט ופנו אליי לעוד דרכי תרומה.',
