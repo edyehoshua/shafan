@@ -3,7 +3,7 @@
  */
 
 export const DONATION_CONFIG = {
-  githubSponsor: 'https://github.com/sponsors/edyhvh',
+  githubSponsor: 'https://github.com/sponsors/jesuisjony',
 } as const
 
 export const BRAND_CONFIG = {
