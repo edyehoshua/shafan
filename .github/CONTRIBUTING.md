@@ -113,7 +113,7 @@ Improve README files, add code comments, or create guides for:
 
 ## Code Review Process
 
-- All PRs require review by `@heyjonyyy` (see [CODEOWNERS](.github/CODEOWNERS))
+- All PRs require review by `@jesuisjony` (see [CODEOWNERS](.github/CODEOWNERS))
 - Automated checks must pass:
   - Frontend linting and type checking
   - Build verification
@@ -138,9 +138,9 @@ Improve README files, add code comments, or create guides for:
 
 ## Questions or Need Help?
 
-- 💬 **General questions**: Open a [Discussion](https://github.com/edyhvh/shafan/discussions)
-- 🐛 **Found a bug**: Create an [Issue](https://github.com/edyhvh/shafan/issues)
-- 🤔 **Not sure where to start**: Comment on an existing issue or reach out to `@heyjonyyy`
+- 💬 **General questions**: Open a [Discussion](https://github.com/jesuisjony/shafan/discussions)
+- 🐛 **Found a bug**: Create an [Issue](https://github.com/jesuisjony/shafan/issues)
+- 🤔 **Not sure where to start**: Comment on an existing issue or reach out to `@jesuisjony`
 
 ## Community Guidelines
 

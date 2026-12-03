@@ -12,10 +12,9 @@ export const BRAND_CONFIG = {
   socialImageUrl: 'https://shafan.xyz/banner.png',
   logoUrl: 'https://shafan.xyz/icon.png',
   twitterHandle: '@shafanxyz',
-  githubUrl: 'https://github.com/heyjonyyy/shafan',
-  youtubeUrl: 'https://www.youtube.com/@edyhvh',
-  authorName: 'heyjonyyy',
-  authorUrl: 'https://github.com/heyjonyyy',
+  githubUrl: 'https://github.com/jesuisjony/shafan',
+  authorName: 'jesuisjony',
+  authorUrl: 'https://github.com/jesuisjony',
   contentPublishedTime: '2026-01-15T00:00:00Z',
   contentModifiedTime: '2026-04-10T00:00:00Z',
 } as const
